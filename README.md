@@ -1,6 +1,6 @@
 # Chulapa remote-theme example
 
-This example uses [Chulapa v2.3.0](https://github.com/dieghernan/chulapa/releases/tag/v2.3.0)
+This example uses [Chulapa v2.4.0](https://github.com/dieghernan/chulapa/releases/tag/v2.4.0)
 through `jekyll-remote-theme`. Clone or fork this repository to reuse the example,
 or use [Chulapa 101](https://github.com/dieghernan/chulapa-101/generate) for the
 ready-to-publish blog template. For the RubyGems installation example, see
@@ -23,4 +23,4 @@ Contains basic configuration to get you a site with:
 Edit your site details in `_config.yml` and replace the sample content.
 Run `bundle install` and `bundle exec jekyll serve` to preview your site. To
 upgrade the theme, change the tag on `remote_theme` and rebuild.
-[Configuration reference](https://dieghernan.github.io/chulapa/docs/02-config)
+[Configuration reference](https://dieghernan.github.io/chulapa/docs/02-config) · [Upgrade checks](https://dieghernan.github.io/chulapa/docs/07-migration#upgrade-to-v240)

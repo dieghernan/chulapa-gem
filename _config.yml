@@ -1,6 +1,6 @@
 github: [metadata]
 
-remote_theme: dieghernan/chulapa@v2.3.0
+remote_theme: dieghernan/chulapa@v2.4.0
 # theme: chulapa-jekyll
 
 # Find errors on this file with http://www.yamllint.com/
@@ -64,14 +64,16 @@ analytics_id            :
 
 # Search providers
 # Available free search engines:
-# - lunr https://lunrjs.com/ 
+# - minisearch https://lucaong.github.io/minisearch/ (recommended, Chulapa v2.4.0)
+# - fusejs https://fusejs.io/ (recommended)
+# - lunr https://lunrjs.com/ (only receives fixes)
 # - algolia v4 https://www.algolia.com/ - needs further configuration
 # - google custom search engine https://cse.google.es/ 
 search:
-  provider              : lunr # Supported providers: lunr, algolia, google, simplesearch and fusejs.
+  provider              : lunr # Supported providers: minisearch, fusejs, lunr, simplesearch, algolia and google.
   label                 :  #default ["Search"] Text on navbar when search is enabled 
   landing_page          : /search.html # Matches the existing search page permalink.
-  maxwords              : 10000  #default [30] Lunr, Simple-Jekyll-Search and Fuse.js only
+  maxwords              : 10000  #default [30] Local providers only
   algolia_logo          :  true #Displays algolia logo. Should be set to true if you are on a community plan, otherwise false. 
   show_attrib           :    
 
