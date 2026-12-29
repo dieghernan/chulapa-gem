@@ -23,33 +23,13 @@
     <content type="html" xml:base="https://dieghernan.github.io/chulapa-gem/20201231_current-skin/">&lt;p&gt;Showing al the different Bootstrap components available&lt;/p&gt;&lt;img src=&quot;https://picsum.photos/id/1018/2000/2000&quot; alt=&quot;&quot;&gt;&lt;p&gt;10 min.&lt;/p&gt;
     &lt;p&gt;This is a demo page showing the different components of Bootstrap and how they look on this site under the current configuration.&lt;/p&gt;
 
-&lt;nav aria-label=&quot;Navigation&quot; class=&quot;container-lg chulapa-pagination  &quot;&gt;
-  &lt;ul class=&quot;col-lg-8 offset-lg-2 pagination chulapa-pagination-round px-0 &quot;&gt;
-    &lt;li class=&quot;page-item text-left mr-0 &quot;&gt;
-      &lt;a class=&quot;page-link border-0 px-4&quot; href=&quot;https://dieghernan.github.io/chulapa-gem/20191127_acueduct-of-segovia/&quot;&gt;
-	  &lt;i class=&quot;fa fa-chevron-left&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;sr-only&quot;&gt;Previous&lt;/span&gt;
-	  &lt;/a&gt;
-    &lt;/li&gt;
-    &lt;li class=&quot;page-item border-0 disabled text-left ml-0 mr-auto d-none d-md-inline &quot;&gt;
-      &lt;p class=&quot;page-link chulapa-label&quot;&gt;The Acueduct of Segovia&lt;/p&gt;
-    &lt;/li&gt;
-    &lt;li class=&quot;page-item border-0 disabled text-left ml-0 mr-auto d-none d-sm-inline d-md-none &quot;&gt;
-      &lt;p class=&quot;page-link chulapa-label&quot;&gt;The Acueduct o...&lt;/p&gt;
-    &lt;/li&gt;
-	  &lt;li class=&quot;page-item disabled mx-auto invisible&quot;&gt;
-	   &lt;p class=&quot;page-link&quot;&gt;|&lt;/p&gt;
-	  &lt;/li&gt;	
-	  &lt;li class=&quot;page-item border-0 disabled text-right mr-0 ml-auto d-none d-sm-inline d-md-none invisible&quot;&gt;
-	    &lt;p class=&quot;page-link chulapa-label&quot;&gt;&lt;/p&gt;
-	  &lt;/li&gt;
-	  &lt;li class=&quot;page-item border-0 disabled text-right mr-0 ml-auto d-none d-md-inline invisible&quot;&gt;
-	    &lt;p class=&quot;page-link chulapa-label&quot;&gt;&lt;/p&gt;
-	  &lt;/li&gt;
-    &lt;li class=&quot;page-item text-right ml-0 invisible&quot;&gt;
-      &lt;span class=&quot;page-link border-0 px-4&quot;&gt;
-	  &lt;i class=&quot;fa fa-chevron-right&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;&lt;span class=&quot;sr-only&quot;&gt;Next&lt;/span&gt;&lt;/span&gt;
-    &lt;/li&gt;
-  &lt;/ul&gt;
+&lt;nav aria-label=&quot;Adjacent pages&quot; class=&quot;container-lg chulapa-pagination chulapa-post-nav&quot;&gt;
+  &lt;ul class=&quot;col-lg-8 offset-lg-2 pagination chulapa-pagination-round px-0&quot;&gt;&lt;li class=&quot;page-item text-left&quot;&gt;
+        &lt;a class=&quot;page-link border-0&quot; href=&quot;https://dieghernan.github.io/chulapa-gem/20191127_acueduct-of-segovia/&quot; rel=&quot;prev&quot;&gt;
+          &lt;span class=&quot;chulapa-post-nav-arrow&quot; aria-hidden=&quot;true&quot;&gt;&lt;/span&gt;
+          &lt;span class=&quot;chulapa-post-nav-title&quot;&gt;&lt;span class=&quot;sr-only&quot;&gt;Previous: &lt;/span&gt;The Acueduct of Segovia&lt;/span&gt;
+        &lt;/a&gt;
+      &lt;/li&gt;&lt;/ul&gt;
 &lt;/nav&gt;
 
 &lt;div class=&quot;container-lg my-1&quot;&gt;
@@ -58,8 +38,7 @@
       &lt;div&gt;
         &lt;i class=&quot;far fa-folder-open mt-2 mr-1 fa-xs&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;
       &lt;/div&gt;
-      &lt;div class=&quot;d-flex flex-wrap&quot;&gt;
-        &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/categories#skins&quot; class=&quot;badge chulapa-pill-bg-secondary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;skins&lt;/a&gt;
+      &lt;div class=&quot;d-flex flex-wrap&quot;&gt;&lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/categories#skins&quot; class=&quot;badge chulapa-pill-bg-secondary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;skins&lt;/a&gt;
       &lt;/div&gt;
     &lt;/div&gt;
   &lt;/div&gt;
@@ -71,18 +50,12 @@
       &lt;div&gt;
         &lt;i class=&quot;fas fa-tag mt-2 mr-1 fa-xs&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;
       &lt;/div&gt;
-      &lt;div&gt;
-        &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#skin&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;skin&lt;/a&gt;
-      
-        &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#bootstrap&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;bootstrap&lt;/a&gt;
-      
-        &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#current-theme&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;current-theme&lt;/a&gt;
-      
-        &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#header-hero&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;header-hero&lt;/a&gt;
-      
-        &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#image&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;image&lt;/a&gt;
-      
-        &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#demo&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;demo&lt;/a&gt;
+      &lt;div&gt;&lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#skin&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;skin&lt;/a&gt;
+      &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#bootstrap&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;bootstrap&lt;/a&gt;
+      &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#current-theme&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;current-theme&lt;/a&gt;
+      &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#header-hero&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;header-hero&lt;/a&gt;
+      &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#image&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;image&lt;/a&gt;
+      &lt;a href=&quot;https://dieghernan.github.io/chulapa-gem/tags#demo&quot; class=&quot;badge chulapa-pill-bg-primary mt-1 p-category&quot; rel=&quot;tag&quot;&gt;demo&lt;/a&gt;
       &lt;/div&gt;
     &lt;/div&gt;
   &lt;/div&gt;
@@ -162,22 +135,44 @@
                 &lt;/li&gt;&lt;li class=&quot;nav-item&quot;&gt;
                   &lt;a class=&quot;nav-link &quot; href=&quot;https://github.com/dieghernan/chulapa-101/generate&quot;&gt;Use this template&lt;/a&gt;
                 &lt;/li&gt;&lt;li class=&quot;nav-item&quot;&gt;
-                  &lt;a class=&quot;nav-link &quot; href=&quot;https://dieghernan.github.io/chulapa-gem/search.html&quot;&gt;
-                    &lt;i class=&quot;fa fa-search mr-1&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;
-                    &lt;span class=&quot;d-lg-none&quot; aria-hidden=&quot;true&quot;&gt;Search&lt;/span&gt;
+                  &lt;a class=&quot;nav-link &quot; href=&quot;https://dieghernan.github.io/chulapa-gem/search.html&quot;&gt;&lt;svg class=&quot;chulapa-icon&quot; aria-hidden=&quot;true&quot; width=&quot;1.25em&quot; height=&quot;1.25em&quot; fill=&quot;currentColor&quot; viewBox=&quot;0 0 640 640&quot;&gt;
+  &lt;!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --&gt;
+  &lt;path d=&quot;M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z&quot; /&gt;
+&lt;/svg&gt;&lt;span class=&quot;d-lg-none ml-1&quot; aria-hidden=&quot;true&quot;&gt;Search&lt;/span&gt;
                     &lt;span class=&quot;sr-only&quot;&gt;Search&lt;/span&gt;
                   &lt;/a&gt;
-                &lt;/li&gt;&lt;li class=&quot;nav-item dropdown chulapa-theme-selector&quot;&gt;
+                &lt;/li&gt;
+&lt;li class=&quot;nav-item dropdown chulapa-theme-selector&quot;&gt;
   &lt;button type=&quot;button&quot; class=&quot;nav-link dropdown-toggle chulapa-theme-toggle&quot; id=&quot;chulapa-theme-demo-dark&quot; data-toggle=&quot;dropdown&quot; aria-expanded=&quot;false&quot; aria-label=&quot;Color theme: Light&quot; title=&quot;Color theme: Light&quot;&gt;
-    &lt;i class=&quot;fas fa-sun&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;
+    &lt;span class=&quot;chulapa-theme-icon&quot; aria-hidden=&quot;true&quot;&gt;&lt;svg class=&quot;chulapa-icon&quot; aria-hidden=&quot;true&quot; width=&quot;1.25em&quot; height=&quot;1.25em&quot; fill=&quot;currentColor&quot; data-icon-mode=&quot;light&quot; viewBox=&quot;0 0 640 640&quot;&gt;
+  &lt;!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --&gt;
+  &lt;path d=&quot;M320 32C328.4 32 336.3 36.4 340.6 43.7L396.1 136.3L500.9 110C509.1 108 517.8 110.4 523.7 116.3C529.6 122.2 532 131 530 139.1L503.7 243.8L596.4 299.3C603.6 303.6 608.1 311.5 608.1 319.9C608.1 328.3 603.7 336.2 596.4 340.5L503.7 396.1L530 500.8C532 509 529.6 517.7 523.7 523.6C517.8 529.5 509 532 500.9 530L396.2 503.7L340.7 596.4C336.4 603.6 328.5 608.1 320.1 608.1C311.7 608.1 303.8 603.7 299.5 596.4L243.9 503.7L139.2 530C131 532 122.4 529.6 116.4 523.7C110.4 517.8 108 509 110 500.8L136.2 396.1L43.6 340.6C36.4 336.2 32 328.4 32 320C32 311.6 36.4 303.7 43.7 299.4L136.3 243.9L110 139.1C108 130.9 110.3 122.3 116.3 116.3C122.3 110.3 131 108 139.2 110L243.9 136.2L299.4 43.6L301.2 41C305.7 35.3 312.6 31.9 320 31.9zM320 176C240.5 176 176 240.5 176 320C176 399.5 240.5 464 320 464C399.5 464 464 399.5 464 320C464 240.5 399.5 176 320 176zM320 416C267 416 224 373 224 320C224 267 267 224 320 224C373 224 416 267 416 320C416 373 373 416 320 416z&quot; /&gt;
+&lt;/svg&gt;&lt;svg class=&quot;chulapa-icon&quot; aria-hidden=&quot;true&quot; width=&quot;1.25em&quot; height=&quot;1.25em&quot; fill=&quot;currentColor&quot; data-icon-mode=&quot;dark&quot; viewBox=&quot;0 0 640 640&quot;&gt;
+  &lt;!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --&gt;
+  &lt;path d=&quot;M320 64C178.6 64 64 178.6 64 320C64 461.4 178.6 576 320 576C388.8 576 451.3 548.8 497.3 504.6C504.6 497.6 506.7 486.7 502.6 477.5C498.5 468.3 488.9 462.6 478.8 463.4C473.9 463.8 469 464 464 464C362.4 464 280 381.6 280 280C280 207.9 321.5 145.4 382.1 115.2C391.2 110.7 396.4 100.9 395.2 90.8C394 80.7 386.6 72.5 376.7 70.3C358.4 66.2 339.4 64 320 64z&quot; /&gt;
+&lt;/svg&gt;&lt;svg class=&quot;chulapa-icon&quot; aria-hidden=&quot;true&quot; width=&quot;1.25em&quot; height=&quot;1.25em&quot; fill=&quot;currentColor&quot; data-icon-mode=&quot;auto&quot; viewBox=&quot;0 0 640 640&quot;&gt;
+  &lt;!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --&gt;
+  &lt;path d=&quot;M512 320C512 214 426 128 320 128L320 512C426 512 512 426 512 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z&quot; /&gt;
+&lt;/svg&gt;&lt;/span&gt;
     &lt;span class=&quot;chulapa-theme-label&quot;&gt;Light&lt;/span&gt;
   &lt;/button&gt;
   &lt;div class=&quot;dropdown-menu dropdown-menu-right&quot; role=&quot;group&quot; aria-labelledby=&quot;chulapa-theme-demo-dark&quot;&gt;
-    &lt;button type=&quot;button&quot; class=&quot;dropdown-item&quot; data-theme-mode=&quot;light&quot; aria-pressed=&quot;true&quot;&gt;&lt;i class=&quot;fas fa-sun mr-2&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Light&lt;/button&gt;
-    &lt;button type=&quot;button&quot; class=&quot;dropdown-item&quot; data-theme-mode=&quot;dark&quot; aria-pressed=&quot;false&quot;&gt;&lt;i class=&quot;fas fa-moon mr-2&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Dark&lt;/button&gt;
-    &lt;button type=&quot;button&quot; class=&quot;dropdown-item&quot; data-theme-mode=&quot;auto&quot; aria-pressed=&quot;false&quot;&gt;&lt;i class=&quot;fa fa-adjust mr-2&quot; aria-hidden=&quot;true&quot;&gt;&lt;/i&gt;Auto&lt;/button&gt;
+    &lt;button type=&quot;button&quot; class=&quot;dropdown-item&quot; data-theme-mode=&quot;light&quot; aria-pressed=&quot;true&quot;&gt;&lt;svg class=&quot;chulapa-icon mr-1&quot; aria-hidden=&quot;true&quot; width=&quot;1.25em&quot; height=&quot;1.25em&quot; fill=&quot;currentColor&quot; viewBox=&quot;0 0 640 640&quot;&gt;
+  &lt;!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --&gt;
+  &lt;path d=&quot;M320 32C328.4 32 336.3 36.4 340.6 43.7L396.1 136.3L500.9 110C509.1 108 517.8 110.4 523.7 116.3C529.6 122.2 532 131 530 139.1L503.7 243.8L596.4 299.3C603.6 303.6 608.1 311.5 608.1 319.9C608.1 328.3 603.7 336.2 596.4 340.5L503.7 396.1L530 500.8C532 509 529.6 517.7 523.7 523.6C517.8 529.5 509 532 500.9 530L396.2 503.7L340.7 596.4C336.4 603.6 328.5 608.1 320.1 608.1C311.7 608.1 303.8 603.7 299.5 596.4L243.9 503.7L139.2 530C131 532 122.4 529.6 116.4 523.7C110.4 517.8 108 509 110 500.8L136.2 396.1L43.6 340.6C36.4 336.2 32 328.4 32 320C32 311.6 36.4 303.7 43.7 299.4L136.3 243.9L110 139.1C108 130.9 110.3 122.3 116.3 116.3C122.3 110.3 131 108 139.2 110L243.9 136.2L299.4 43.6L301.2 41C305.7 35.3 312.6 31.9 320 31.9zM320 176C240.5 176 176 240.5 176 320C176 399.5 240.5 464 320 464C399.5 464 464 399.5 464 320C464 240.5 399.5 176 320 176zM320 416C267 416 224 373 224 320C224 267 267 224 320 224C373 224 416 267 416 320C416 373 373 416 320 416z&quot; /&gt;
+&lt;/svg&gt;Light&lt;/button&gt;
+    &lt;button type=&quot;button&quot; class=&quot;dropdown-item&quot; data-theme-mode=&quot;dark&quot; aria-pressed=&quot;false&quot;&gt;&lt;svg class=&quot;chulapa-icon mr-1&quot; aria-hidden=&quot;true&quot; width=&quot;1.25em&quot; height=&quot;1.25em&quot; fill=&quot;currentColor&quot; viewBox=&quot;0 0 640 640&quot;&gt;
+  &lt;!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --&gt;
+  &lt;path d=&quot;M320 64C178.6 64 64 178.6 64 320C64 461.4 178.6 576 320 576C388.8 576 451.3 548.8 497.3 504.6C504.6 497.6 506.7 486.7 502.6 477.5C498.5 468.3 488.9 462.6 478.8 463.4C473.9 463.8 469 464 464 464C362.4 464 280 381.6 280 280C280 207.9 321.5 145.4 382.1 115.2C391.2 110.7 396.4 100.9 395.2 90.8C394 80.7 386.6 72.5 376.7 70.3C358.4 66.2 339.4 64 320 64z&quot; /&gt;
+&lt;/svg&gt;Dark&lt;/button&gt;
+    &lt;button type=&quot;button&quot; class=&quot;dropdown-item&quot; data-theme-mode=&quot;auto&quot; aria-pressed=&quot;false&quot;&gt;&lt;svg class=&quot;chulapa-icon mr-1&quot; aria-hidden=&quot;true&quot; width=&quot;1.25em&quot; height=&quot;1.25em&quot; fill=&quot;currentColor&quot; viewBox=&quot;0 0 640 640&quot;&gt;
+  &lt;!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --&gt;
+  &lt;path d=&quot;M512 320C512 214 426 128 320 128L320 512C426 512 512 426 512 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z&quot; /&gt;
+&lt;/svg&gt;Auto&lt;/button&gt;
   &lt;/div&gt;
 &lt;/li&gt;
+
+
 
                 &lt;/ul&gt;
             &lt;/div&gt;
@@ -523,13 +518,13 @@
               &lt;span class=&quot;k&quot;&gt;if&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;param1&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;param2&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt; &lt;span class=&quot;c1&quot;&gt;# interesting
           &lt;/span&gt;        &lt;span class=&quot;k&quot;&gt;print&lt;/span&gt; &lt;span class=&quot;sh&quot;&gt;&apos;&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;Gre&lt;/span&gt;&lt;span class=&quot;se&quot;&gt;\&apos;&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;ater&lt;/span&gt;&lt;span class=&quot;sh&quot;&gt;&apos;&lt;/span&gt;
               &lt;span class=&quot;nf&quot;&gt;return &lt;/span&gt;&lt;span class=&quot;p&quot;&gt;(&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;param2&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;-&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;param1&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;mi&quot;&gt;1&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;+&lt;/span&gt; &lt;span class=&quot;mb&quot;&gt;0b10&lt;/span&gt;&lt;span class=&quot;n&quot;&gt;l&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;)&lt;/span&gt; &lt;span class=&quot;ow&quot;&gt;or&lt;/span&gt; &lt;span class=&quot;bp&quot;&gt;None&lt;/span&gt;
-          
+
           &lt;span class=&quot;k&quot;&gt;class&lt;/span&gt; &lt;span class=&quot;nc&quot;&gt;SomeClass&lt;/span&gt;&lt;span class=&quot;p&quot;&gt;:&lt;/span&gt;
               &lt;span class=&quot;k&quot;&gt;pass&lt;/span&gt;
-          
+
           &lt;span class=&quot;o&quot;&gt;&amp;gt;&amp;gt;&amp;gt;&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;message&lt;/span&gt; &lt;span class=&quot;o&quot;&gt;=&lt;/span&gt; &lt;span class=&quot;sh&quot;&gt;&apos;&apos;&apos;&lt;/span&gt;&lt;span class=&quot;s&quot;&gt;interpreter
           &lt;/span&gt;&lt;span class=&quot;gp&quot;&gt;...&lt;/span&gt; &lt;span class=&quot;n&quot;&gt;prompt&lt;/span&gt;&lt;span class=&quot;sh&quot;&gt;&apos;&apos;&apos;&lt;/span&gt;
-          
+
           &lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;
       &lt;/div&gt;
     &lt;/div&gt;

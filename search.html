@@ -2,11 +2,11 @@
 <html lang="en-US">
 <head>
     <meta charset="utf-8">
-    <!-- Chulapa Jekyll Theme - v2.3.0 -->
+    <!-- Chulapa Jekyll Theme - v2.4.0 -->
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-11 -->
+    <!-- Page build 2026-12-29 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -168,7 +168,7 @@
 </head>
 
 	<body class="d-flex flex-column">
-	<nav class="navbar navbar-expand-md sticky-top navbar-chulapa" aria-label="primary-navigation">
+	<nav class="navbar navbar-expand-md sticky-top navbar-chulapa" aria-label="Primary navigation">
 	<div class="container-fluid mx-md-2">
 			<a class="navbar-brand font-weight-bold" href="https://dieghernan.github.io/chulapa-gem/">Home</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggler" aria-controls="navbarToggler" aria-expanded="false" aria-label="Toggle navigation">
 				<span class="navbar-toggler-icon"></span>
@@ -185,8 +185,13 @@
 					</li><li class="nav-item">
 						<a class="nav-link " href="https://github.com/dieghernan/chulapa-101/generate">Use this template</a>
 					</li><li class="nav-item">
-						<a class="nav-link " href="https://dieghernan.github.io/chulapa-gem/search.html" aria-current="page">
-							<i class="fa fa-search mr-1" aria-hidden="true"></i><span class="d-md-none" aria-hidden="true">Search</span><span class="sr-only">Search</span>
+						<a class="nav-link " href="https://dieghernan.github.io/chulapa-gem/search.html" aria-current="page"><svg class="chulapa-icon"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+  <path d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z" />
+</svg><span class="d-md-none ml-1" aria-hidden="true">Search</span><span class="sr-only">Search</span>
 						</a>
 					</li>
 			</ul>
@@ -197,7 +202,13 @@
   <div class="container-lg pt-4">
     <div class="row">
        <div class="col-lg-8 offset-lg-2">
-        <h1><i class="fa fa-search" aria-hidden="true"></i> Search</h1>
+        <h1><svg class="chulapa-icon"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+  <path d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z" />
+</svg> Search</h1>
 	   </div>
 	</div>
   </div>
@@ -205,20 +216,17 @@
 <main class="container-lg pt-2 pb-5 flex-fill">
     <div class="row">
         <div class="col-lg-8 offset-lg-2 my-auto text-center">
-
-
 <link rel="stylesheet" href="/chulapa-gem/assets/css/search-lunr.css">
-
-
-<form role="search" class="input-group">
+<div data-chulapa-search="lunr" data-mode="page" data-index="/chulapa-gem/assets/search.json"
+     data-engine="https://cdn.jsdelivr.net/npm/lunr@2.3.9/lunr.min.js" data-integrity="sha384-203J0SNzyqHby3iU6hzvzltrWi/M41wOP5Gu+BiJMz5nwKykbkUx8Kp7iti0Lpli">
+<form role="search" class="input-group" action="/chulapa-gem/search.html" method="get">
     <label class="sr-only" for="search"> Search </label>
-    <input type="search" id="search" class="form-control rounded-right" placeholder="Search...">
+    <input type="search" id="search" name="q" class="form-control rounded-right" placeholder="Search..." autocomplete="off">
 </form>
-
-    <p class="text-right small mt-1"> Powered by <a href="https://lunrjs.com/" class="lunr px-2">L U N R</a></p>
-
+<p class="text-right small mt-1"> Powered by <a href="https://lunrjs.com/" class="lunr px-2">L U N R</a></p>
 <div id="resultscount" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
-<div id="results" class="mt-3 text-left"></div>
+<div id="results" class="mt-3 text-left" data-search-results></div>
+</div>
 </div>
     </div>
 </main>  <!-- Footer -->
@@ -274,9 +282,6 @@
 
 
 <script src="/chulapa-gem/assets/js/chulapa_search.js"></script>
-<script src="https://unpkg.com/lunr/lunr.min.js"></script>
-<script src="https://dieghernan.github.io/chulapa-gem/assets/js/lunr/lunr-store.js"></script>
-<script src="https://dieghernan.github.io/chulapa-gem/assets/js/lunr/lunr-search.min.js"></script>
 
 <!-- start custom scripts to be placed at the bottom of the page -->
 

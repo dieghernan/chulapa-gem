@@ -2,11 +2,11 @@
 <html lang="en-US">
 <head>
     <meta charset="utf-8">
-    <!-- Chulapa Jekyll Theme - v2.3.0 -->
+    <!-- Chulapa Jekyll Theme - v2.4.0 -->
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-11 -->
+    <!-- Page build 2026-12-29 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -107,7 +107,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css">
-    <link rel="preload" href="/chulapa-gem/assets/js/chulapa_script.js" as="script" >
+    <link rel="preload" href="/chulapa-gem/assets/js/chulapa_script.min.js" as="script" >
     <link rel="preload" href="/chulapa-gem/assets/fonts/Chulapa/Chulapa-Bold_vmod.otf" as="font" type="font/otf" crossorigin>
     <!-- Theme css (Bootstrap included) -->
     <link rel="stylesheet" id="maincss" href="https://dieghernan.github.io/chulapa-gem/assets/css/main.css" >
@@ -121,7 +121,7 @@
 </head>
 <body class="d-flex flex-column" id="body">
 	<a class="sr-only sr-only-focusable chulapa-skip-link" href="#chulapa-content">Skip to content</a>
-	<nav class="navbar navbar-expand-md sticky-top navbar-chulapa" aria-label="primary-navigation">
+	<nav class="navbar navbar-expand-md sticky-top navbar-chulapa" aria-label="Primary navigation">
 	<div class="container-fluid mx-md-2">
 			<a class="navbar-brand font-weight-bold" href="https://dieghernan.github.io/chulapa-gem/">Home</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggler" aria-controls="navbarToggler" aria-expanded="false" aria-label="Toggle navigation">
 				<span class="navbar-toggler-icon"></span>
@@ -138,14 +138,20 @@
 					</li><li class="nav-item">
 						<a class="nav-link " href="https://github.com/dieghernan/chulapa-101/generate">Use this template</a>
 					</li><li class="nav-item">
-						<a class="nav-link " href="https://dieghernan.github.io/chulapa-gem/search.html">
-							<i class="fa fa-search mr-1" aria-hidden="true"></i><span class="d-md-none" aria-hidden="true">Search</span><span class="sr-only">Search</span>
+						<a class="nav-link " href="https://dieghernan.github.io/chulapa-gem/search.html"><svg class="chulapa-icon"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z" />
+</svg><span class="d-md-none ml-1" aria-hidden="true">Search</span><span class="sr-only">Search</span>
 						</a>
 					</li>
 			</ul>
 			</div></div>
 </nav>
-			<div id="chulapa-content" tabindex="-1"></div><div class="h-entry d-flex flex-column flex-fill">
+			<div id="chulapa-content" tabindex="-1"></div>
+	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa-gem/current-skin">Invisible link to canonical for Microformats</a>
 	<main class="d-flex flex-column flex-fill">
 	<header class="d-flex align-items-center splash-chulapa"><div class="container-lg">
@@ -154,9 +160,9 @@
  </div>
 </header>
 	<div class="container-lg pb-3 flex-fill">
-<div class="row my-1">
+<div class="row my-1 pr-1 pr-lg-0">
 <div class="col-lg-5 offset-lg-2 col small">
- <nav aria-label="breadcrumb">
+ <nav aria-label="breadcrumb" class="chulapa-breadcrumb">
   <ol class="breadcrumb my-0 py-0 chulapa-bg-transparent pl-0" itemscope itemtype="https://schema.org/BreadcrumbList" itemid="https://dieghernan.github.io/chulapa-gem/current-skin#breadcrumb">
      <li class="breadcrumb-item" itemprop="itemListElement" itemscope
           itemtype="https://schema.org/ListItem" itemid="https://dieghernan.github.io/chulapa-gem/current-skin#breadcrumb-1"><a href="https://dieghernan.github.io/chulapa-gem/" itemprop="item"><span itemprop="name">Home</span></a>
@@ -170,17 +176,16 @@
  </ol>
  </nav>
  <div class="chulapaDateSocial">
-            <time class="dt-updated" datetime="2018-02-07T00:00:00+00:00">07 feb 2018</time> 
-            <i class="fa fa-redo fa-xs" aria-hidden="true"></i>
-            <br>
-            <time class="dt-published font-weight-light chulapa-text-line-through" datetime="2015-03-03T00:00:00+00:00">03 mar 2015</time>
+            <time class="dt-updated" datetime="2018-02-07T00:00:00+00:00">07 Feb 2018</time>
+            <i class="fa fa-redo fa-xs" aria-hidden="true"></i><br>
+            <time class="dt-published font-weight-light chulapa-text-line-through" datetime="2015-03-03T00:00:00+00:00">03 Mar 2015</time>
         </div></div>
-         <div class="col-lg-3 col-sm-4 col-3 text-right lead chulapaDateSocial">
-            <a  href="https://twitter.com/intent/tweet?url=https://dieghernan.github.io/chulapa-gem/current-skin&text=Current+skin&hashtags=skin,bootstrap,currenttheme,headerhero,image" title="Share on X" aria-label="Share on X" ><i class="fab fa-square-x-twitter fa-lg" aria-hidden="true"></i></a>
-            <a href="https://bsky.app/intent/compose?text=Current%20skin%20https://dieghernan.github.io/chulapa-gem/current-skin%20%23skin%20%23bootstrap%20%23currenttheme%20%23headerhero%20%23image" title="Share on Bluesky" aria-label="Share on Bluesky"><i class="fa-brands fa-square-bluesky fa-lg" aria-hidden="true"></i></a>
-            <a  class="d-none d-sm-inline" href="https://www.facebook.com/sharer.php?u=https://dieghernan.github.io/chulapa-gem/current-skin" title="Share on Facebook" aria-label="Share on Facebook" ><i class="fab fa-facebook-square fa-lg" aria-hidden="true"></i></a>
-             <a  class="d-none d-sm-inline" href="https://api.whatsapp.com/send?&text=Current+skin%20https://dieghernan.github.io/chulapa-gem/current-skin" title="Share on Whatsapp" aria-label="Share on Whatsapp" ><i class="fab fa-whatsapp-square fa-lg" aria-hidden="true"></i></a>
-         <a  class="d-none d-sm-inline" href="https://www.linkedin.com/shareArticle?url=https://dieghernan.github.io/chulapa-gem/current-skin&title=Current+skin" title="Share on LinkedIn" aria-label="Share on LinkedIn"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a>
+         <div class="col-auto col-lg-3 lead chulapaDateSocial chulapa-share-links d-flex align-self-start flex-wrap justify-content-end mr-n1">
+            <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fdieghernan.github.io%2Fchulapa-gem%2Fcurrent-skin&amp;text=Current+skin&amp;hashtags=skin%2Cbootstrap%2Ccurrenttheme%2Cheaderhero%2Cimage" title="Share on X" aria-label="Share on X"><i class="fab fa-square-x-twitter fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1" href="https://bsky.app/intent/compose?text=Current+skin+https%3A%2F%2Fdieghernan.github.io%2Fchulapa-gem%2Fcurrent-skin+%23skin+%23bootstrap+%23currenttheme+%23headerhero+%23image" title="Share on Bluesky" aria-label="Share on Bluesky"><i class="fa-brands fa-square-bluesky fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1 d-none d-sm-inline" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fdieghernan.github.io%2Fchulapa-gem%2Fcurrent-skin" title="Share on Facebook" aria-label="Share on Facebook"><i class="fab fa-facebook-square fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1 d-none d-sm-inline" href="https://api.whatsapp.com/send?text=Current+skin+https%3A%2F%2Fdieghernan.github.io%2Fchulapa-gem%2Fcurrent-skin" title="Share on WhatsApp" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp-square fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1 d-none d-sm-inline" href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fdieghernan.github.io%2Fchulapa-gem%2Fcurrent-skin&amp;title=Current+skin" title="Share on LinkedIn" aria-label="Share on LinkedIn"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a>
          </div></div>
 		<div class="row pt-2">
 			<aside class="col-lg-2 mt-lg-3 small"><div class="h-card p-author chulapa-post-author"><div class="row d-flex align-items-center mb-2"><div class="col-9 col-lg-12 text-lg-center p-name">
@@ -208,8 +213,7 @@
      <div>
         <i class="far fa-folder-open mt-2 mr-1 fa-xs" aria-hidden="true"></i>
      </div>
-     <div class="d-flex flex-wrap">
-        <a href="https://dieghernan.github.io/chulapa-gem/categories#skins" class="badge chulapa-pill-bg-secondary mt-1 p-category" rel="tag">skins</a>
+     <div class="d-flex flex-wrap"><a href="https://dieghernan.github.io/chulapa-gem/categories#skins" class="badge chulapa-pill-bg-secondary mt-1 p-category" rel="tag">skins</a>
      </div>
    </div>
  </div>
@@ -220,12 +224,11 @@
      <div>
         <i class="fas fa-tag mt-2 mr-1 fa-xs" aria-hidden="true"></i>
      </div>
-     <div>
-        <a href="https://dieghernan.github.io/chulapa-gem/tags#skin" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag">skin</a>
-        <a href="https://dieghernan.github.io/chulapa-gem/tags#bootstrap" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag">bootstrap</a>
-        <a href="https://dieghernan.github.io/chulapa-gem/tags#current-theme" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag">current-theme</a>
-        <a href="https://dieghernan.github.io/chulapa-gem/tags#header-hero" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag">header-hero</a>
-        <a href="https://dieghernan.github.io/chulapa-gem/tags#image" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag">image</a>
+     <div><a href="https://dieghernan.github.io/chulapa-gem/tags#skin" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag">skin</a>
+      <a href="https://dieghernan.github.io/chulapa-gem/tags#bootstrap" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag">bootstrap</a>
+      <a href="https://dieghernan.github.io/chulapa-gem/tags#current-theme" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag">current-theme</a>
+      <a href="https://dieghernan.github.io/chulapa-gem/tags#header-hero" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag">header-hero</a>
+      <a href="https://dieghernan.github.io/chulapa-gem/tags#image" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag">image</a>
      </div>
    </div>
  </div>
@@ -271,8 +274,7 @@
 <div class="bs-docs-section clearfix">
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h2 id="navbars">Navbars</h2>
+     <div class="page-header"><h2 id="navbars" aria-label="Navbars">Navbars<a href="#navbars" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Navbars</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
      </div>
      <div class="bs-component">
         <!-- Chulapa classic navbar expanding in lg or above --><nav class="navbar navbar-expand-lg sticky-top navbar-chulapa border border-light my-2">
@@ -296,20 +298,40 @@
                </li><li class="nav-item">
                   <a class="nav-link " href="https://github.com/dieghernan/chulapa-101/generate">Use this template</a>
                </li><li class="nav-item">
-                  <a class="nav-link " href="https://dieghernan.github.io/chulapa-gem/search.html">
-                    <i class="fa fa-search mr-1" aria-hidden="true"></i>
-                    <span class="d-lg-none" aria-hidden="true">Search</span>
+                  <a class="nav-link " href="https://dieghernan.github.io/chulapa-gem/search.html"><svg class="chulapa-icon" aria-hidden="true" width="1.25em" height="1.25em" fill="currentColor" viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z" />
+</svg><span class="d-lg-none ml-1" aria-hidden="true">Search</span>
                     <span class="sr-only">Search</span>
                   </a>
-               </li><li class="nav-item dropdown chulapa-theme-selector">
+               </li>
+<li class="nav-item dropdown chulapa-theme-selector">
   <button type="button" class="nav-link dropdown-toggle chulapa-theme-toggle" id="chulapa-theme-demo-dark" data-toggle="dropdown" aria-expanded="false" aria-label="Color theme: Light" title="Color theme: Light">
-    <i class="fas fa-sun" aria-hidden="true"></i>
+    <span class="chulapa-theme-icon" aria-hidden="true"><svg class="chulapa-icon" aria-hidden="true" width="1.25em" height="1.25em" fill="currentColor" data-icon-mode="light" viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M320 32C328.4 32 336.3 36.4 340.6 43.7L396.1 136.3L500.9 110C509.1 108 517.8 110.4 523.7 116.3C529.6 122.2 532 131 530 139.1L503.7 243.8L596.4 299.3C603.6 303.6 608.1 311.5 608.1 319.9C608.1 328.3 603.7 336.2 596.4 340.5L503.7 396.1L530 500.8C532 509 529.6 517.7 523.7 523.6C517.8 529.5 509 532 500.9 530L396.2 503.7L340.7 596.4C336.4 603.6 328.5 608.1 320.1 608.1C311.7 608.1 303.8 603.7 299.5 596.4L243.9 503.7L139.2 530C131 532 122.4 529.6 116.4 523.7C110.4 517.8 108 509 110 500.8L136.2 396.1L43.6 340.6C36.4 336.2 32 328.4 32 320C32 311.6 36.4 303.7 43.7 299.4L136.3 243.9L110 139.1C108 130.9 110.3 122.3 116.3 116.3C122.3 110.3 131 108 139.2 110L243.9 136.2L299.4 43.6L301.2 41C305.7 35.3 312.6 31.9 320 31.9zM320 176C240.5 176 176 240.5 176 320C176 399.5 240.5 464 320 464C399.5 464 464 399.5 464 320C464 240.5 399.5 176 320 176zM320 416C267 416 224 373 224 320C224 267 267 224 320 224C373 224 416 267 416 320C416 373 373 416 320 416z" />
+</svg><svg class="chulapa-icon" aria-hidden="true" width="1.25em" height="1.25em" fill="currentColor" data-icon-mode="dark" viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M320 64C178.6 64 64 178.6 64 320C64 461.4 178.6 576 320 576C388.8 576 451.3 548.8 497.3 504.6C504.6 497.6 506.7 486.7 502.6 477.5C498.5 468.3 488.9 462.6 478.8 463.4C473.9 463.8 469 464 464 464C362.4 464 280 381.6 280 280C280 207.9 321.5 145.4 382.1 115.2C391.2 110.7 396.4 100.9 395.2 90.8C394 80.7 386.6 72.5 376.7 70.3C358.4 66.2 339.4 64 320 64z" />
+</svg><svg class="chulapa-icon" aria-hidden="true" width="1.25em" height="1.25em" fill="currentColor" data-icon-mode="auto" viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M512 320C512 214 426 128 320 128L320 512C426 512 512 426 512 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
+</svg></span>
     <span class="chulapa-theme-label">Light</span>
   </button>
  <div class="dropdown-menu dropdown-menu-right" role="group" aria-labelledby="chulapa-theme-demo-dark">
-    <button type="button" class="dropdown-item" data-theme-mode="light" aria-pressed="true"><i class="fas fa-sun mr-2" aria-hidden="true"></i>Light</button>
-    <button type="button" class="dropdown-item" data-theme-mode="dark" aria-pressed="false"><i class="fas fa-moon mr-2" aria-hidden="true"></i>Dark</button>
-    <button type="button" class="dropdown-item" data-theme-mode="auto" aria-pressed="false"><i class="fa fa-adjust mr-2" aria-hidden="true"></i>Auto</button>
+    <button type="button" class="dropdown-item" data-theme-mode="light" aria-pressed="true"><svg class="chulapa-icon mr-1" aria-hidden="true" width="1.25em" height="1.25em" fill="currentColor" viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M320 32C328.4 32 336.3 36.4 340.6 43.7L396.1 136.3L500.9 110C509.1 108 517.8 110.4 523.7 116.3C529.6 122.2 532 131 530 139.1L503.7 243.8L596.4 299.3C603.6 303.6 608.1 311.5 608.1 319.9C608.1 328.3 603.7 336.2 596.4 340.5L503.7 396.1L530 500.8C532 509 529.6 517.7 523.7 523.6C517.8 529.5 509 532 500.9 530L396.2 503.7L340.7 596.4C336.4 603.6 328.5 608.1 320.1 608.1C311.7 608.1 303.8 603.7 299.5 596.4L243.9 503.7L139.2 530C131 532 122.4 529.6 116.4 523.7C110.4 517.8 108 509 110 500.8L136.2 396.1L43.6 340.6C36.4 336.2 32 328.4 32 320C32 311.6 36.4 303.7 43.7 299.4L136.3 243.9L110 139.1C108 130.9 110.3 122.3 116.3 116.3C122.3 110.3 131 108 139.2 110L243.9 136.2L299.4 43.6L301.2 41C305.7 35.3 312.6 31.9 320 31.9zM320 176C240.5 176 176 240.5 176 320C176 399.5 240.5 464 320 464C399.5 464 464 399.5 464 320C464 240.5 399.5 176 320 176zM320 416C267 416 224 373 224 320C224 267 267 224 320 224C373 224 416 267 416 320C416 373 373 416 320 416z" />
+</svg>Light</button>
+    <button type="button" class="dropdown-item" data-theme-mode="dark" aria-pressed="false"><svg class="chulapa-icon mr-1" aria-hidden="true" width="1.25em" height="1.25em" fill="currentColor" viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M320 64C178.6 64 64 178.6 64 320C64 461.4 178.6 576 320 576C388.8 576 451.3 548.8 497.3 504.6C504.6 497.6 506.7 486.7 502.6 477.5C498.5 468.3 488.9 462.6 478.8 463.4C473.9 463.8 469 464 464 464C362.4 464 280 381.6 280 280C280 207.9 321.5 145.4 382.1 115.2C391.2 110.7 396.4 100.9 395.2 90.8C394 80.7 386.6 72.5 376.7 70.3C358.4 66.2 339.4 64 320 64z" />
+</svg>Dark</button>
+    <button type="button" class="dropdown-item" data-theme-mode="auto" aria-pressed="false"><svg class="chulapa-icon mr-1" aria-hidden="true" width="1.25em" height="1.25em" fill="currentColor" viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M512 320C512 214 426 128 320 128L320 512C426 512 512 426 512 320zM64 320C64 178.6 178.6 64 320 64C461.4 64 576 178.6 576 320C576 461.4 461.4 576 320 576C178.6 576 64 461.4 64 320z" />
+</svg>Auto</button>
  </div>
 </li>
                </ul>
@@ -408,8 +430,7 @@
 <div class="bs-docs-section">
  <div class="page-header">
    <div class="row">
-     <div class="col-lg-12">
-       <h2 id="buttons">Buttons</h2>
+     <div class="col-lg-12"><h2 id="buttons" aria-label="Buttons">Buttons<a href="#buttons" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Buttons</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
      </div>
    </div>
  </div>
@@ -558,29 +579,20 @@
 <div class="bs-docs-section">
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h2 id="typography">Typography</h2>
+     <div class="page-header"><h2 id="typography" aria-label="Typography">Typography<a href="#typography" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Typography</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
      </div>
    </div>
  </div>
   <!-- Headings -->
  <div class="row">
    <div class="col-lg-4">
-     <div class="bs-component">
-       <h1>Heading 1</h1>
-       <h2>Heading 2</h2>
-       <h3>Heading 3</h3>
-       <h4>Heading 4</h4>
-       <h5>Heading 5</h5>
-       <h6>Heading 6</h6>
-       <h4> Heading <small class="text-muted">with muted text</small>
+     <div class="bs-component"><h1>Heading 1</h1><h2>Heading 2</h2><h3>Heading 3</h3><h4>Heading 4</h4><h5>Heading 5</h5><h6>Heading 6</h6><h4> Heading <small class="text-muted">with muted text</small>
        </h4>
        <p class="lead">Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor.</p>
      </div>
    </div>
    <div class="col-lg-4">
-     <div class="bs-component">
-       <h3>Example body text</h3>
+     <div class="bs-component"><h3>Example body text</h3>
        <p>Nullam quis risus eget <a href="#">urna mollis ornare</a> vel eu leo. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nullam id dolor id nibh ultricies vehicula.</p>
        <p>
           <small>This line of text is meant to be treated as fine print.</small>
@@ -591,8 +603,7 @@
      </div>
    </div>
    <div class="col-lg-4">
-     <div class="bs-component">
-       <h3>Emphasis classes</h3>
+     <div class="bs-component"><h3>Emphasis classes</h3>
        <p class="text-muted">Fusce dapibus, tellus ac cursus commodo, tortor mauris nibh.</p>
        <p class="text-primary">Nullam id dolor id nibh ultricies vehicula ut id elit.</p>
        <p class="text-secondary">Pellentesque ornare sem lacinia quam venenatis vestibulum.</p>
@@ -605,8 +616,7 @@
  </div>
   <!-- Blockquotes -->
  <div class="row">
-   <div class="col-lg-12">
-     <h3 id="type-blockquotes">Blockquotes</h3>
+   <div class="col-lg-12"><h3 id="type-blockquotes" aria-label="Blockquotes">Blockquotes<a href="#type-blockquotes" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Blockquotes</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
    </div>
  </div>
  <div class="row">
@@ -641,28 +651,26 @@
   <!-- Syntax Highlight -->
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h3 id="syntax">Syntax Highlight</h3>
+     <div class="page-header"><h3 id="syntax" aria-label="Syntax Highlight">Syntax Highlight<a href="#syntax" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Syntax Highlight</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
      </div>
    </div>
  </div>
  <div class="row">
    <div class="col-lg-12">
-     <div class="bs-component">
-       <h4>Python</h4>
+     <div class="bs-component"><h4>Python</h4>
        <div class="highlight"><pre class="highlight"><code id="clipboard_code1"><span class="nd">@requires_authorization</span>
           <span class="k">def</span> <span class="nf">somefunc</span><span class="p">(</span><span class="n">param1</span><span class="o">=</span><span class="sh">''</span><span class="p">,</span> <span class="n">param2</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
               <span class="sa">r</span><span class="sh">'''</span><span class="s">A docstring</span><span class="sh">'''</span>
               <span class="k">if</span> <span class="n">param1</span> <span class="o">&gt;</span> <span class="n">param2</span><span class="p">:</span> <span class="c1"># interesting
           </span>        <span class="k">print</span> <span class="sh">'</span><span class="s">Gre</span><span class="se">\'</span><span class="s">ater</span><span class="sh">'</span>
               <span class="nf">return </span><span class="p">(</span><span class="n">param2</span> <span class="o">-</span> <span class="n">param1</span> <span class="o">+</span> <span class="mi">1</span> <span class="o">+</span> <span class="mb">0b10</span><span class="n">l</span><span class="p">)</span> <span class="ow">or</span> <span class="bp">None</span>
-          
+
           <span class="k">class</span> <span class="nc">SomeClass</span><span class="p">:</span>
               <span class="k">pass</span>
-          
+
           <span class="o">&gt;&gt;&gt;</span> <span class="n">message</span> <span class="o">=</span> <span class="sh">'''</span><span class="s">interpreter
           </span><span class="gp">...</span> <span class="n">prompt</span><span class="sh">'''</span>
-          
+
           </code></pre></div>
      </div>
    </div>
@@ -671,12 +679,10 @@
 <div class="bs-docs-section">
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h2 id="tables">Tables</h2>
+     <div class="page-header"><h2 id="tables" aria-label="Tables">Tables<a href="#tables" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Tables</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
      </div>
-     <div class="bs-component table-responsive">
-       <h3 id="tables-contextual">Contextual classes</h3>
-       <table class="table table-hover table-responsive w-100 d-block d-table">
+     <div class="bs-component table-responsive"><h3 id="tables-contextual" aria-label="Contextual classes">Contextual classes<a href="#tables-contextual" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Contextual classes</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+       <div class="table-responsive"><table class="table table-hover table-responsive w-100 d-block d-table">
         <thead>
            <tr>
              <th scope="col">Type</th>
@@ -747,11 +753,10 @@
              <td>Column content</td>
            </tr>
          </tbody>
-       </table>
+       </table></div>
      </div>
-     <div>
-       <h3 id="tables-stripped">Stripped rows</h3>
-       <table class="table table-striped table-responsive w-100 d-block d-table">
+     <div><h3 id="tables-stripped" aria-label="Stripped rows">Stripped rows<a href="#tables-stripped" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Stripped rows</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+       <div class="table-responsive"><table class="table table-striped table-responsive w-100 d-block d-table">
         <thead>
            <tr>
              <th scope="col">#</th>
@@ -780,11 +785,10 @@
              <td>@twitter</td>
            </tr>
          </tbody>
-       </table>
+       </table></div>
      </div>
-     <div class="bs-component table-responsive">
-       <h3 id="tables-bordered">Bordered table</h3>
-       <table class="table table-bordered table-responsive w-100 d-block d-table">
+     <div class="bs-component table-responsive"><h3 id="tables-bordered" aria-label="Bordered table">Bordered table<a href="#tables-bordered" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Bordered table</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+       <div class="table-responsive"><table class="table table-bordered table-responsive w-100 d-block d-table">
         <thead>
            <tr>
              <th scope="col">#</th>
@@ -813,11 +817,10 @@
              <td>@twitter</td>
            </tr>
          </tbody>
-       </table>
+       </table></div>
      </div>
-     <div>
-       <h3 id="base">Base table</h3>
-       <table>
+     <div><h3 id="base" aria-label="Base table">Base table<a href="#base" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Base table</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
+       <div class="table-responsive"><table>
         <thead>
            <tr>
              <th>Header</th>
@@ -890,7 +893,7 @@
              <td>Cell</td>
            </tr>
          </tbody>
-       </table>
+       </table></div>
      </div>
       <!-- /example -->
    </div>
@@ -899,8 +902,7 @@
 <div class="bs-docs-section">
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h2 id="forms">Forms</h2>
+     <div class="page-header"><h2 id="forms" aria-label="Forms">Forms<a href="#forms" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Forms</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
      </div>
    </div>
  </div>
@@ -1105,14 +1107,12 @@
 <div class="bs-docs-section">
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h2 id="navs">Navs</h2>
+     <div class="page-header"><h2 id="navs" aria-label="Navs">Navs<a href="#navs" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Navs</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
      </div>
    </div>
  </div>
  <div class="row" style="margin-bottom: 2rem;">
-   <div class="col-lg-6">
-     <h3 id="nav-tabs">Tabs</h3>
+   <div class="col-lg-6"><h3 id="nav-tabs" aria-label="Tabs">Tabs<a href="#nav-tabs" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Tabs</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
      <div class="bs-component">
        <ul class="nav nav-tabs">
          <li class="nav-item">
@@ -1151,8 +1151,7 @@
        </div>
      </div>
    </div>
-   <div class="col-lg-6">
-     <h3 id="nav-pills">Pills</h3>
+   <div class="col-lg-6"><h3 id="nav-pills" aria-label="Pills">Pills<a href="#nav-pills" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Pills</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
      <div class="bs-component">
        <ul class="nav nav-pills">
          <li class="nav-item">
@@ -1203,8 +1202,7 @@
    </div>
  </div>
  <div class="row">
-   <div class="col-lg-6">
-     <h3 id="nav-breadcrumbs">Breadcrumbs</h3>
+   <div class="col-lg-6"><h3 id="nav-breadcrumbs" aria-label="Breadcrumbs">Breadcrumbs<a href="#nav-breadcrumbs" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Breadcrumbs</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
      <div class="bs-component">
        <ol class="breadcrumb">
          <li class="breadcrumb-item active">Home</li>
@@ -1226,8 +1224,7 @@
        </ol>
      </div>
    </div>
-   <div class="col-lg-6">
-     <h3 id="pagination">Pagination</h3>
+   <div class="col-lg-6"><h3 id="pagination" aria-label="Pagination">Pagination<a href="#pagination" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Pagination</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
      <div class="bs-component">
        <div>
          <ul class="pagination">
@@ -1305,18 +1302,15 @@
 <div class="bs-docs-section">
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h2 id="indicators">Indicators</h2>
+     <div class="page-header"><h2 id="indicators" aria-label="Indicators">Indicators<a href="#indicators" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Indicators</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
      </div>
    </div>
  </div>
  <div class="row">
-   <div class="col-lg-12">
-     <h3>Alerts</h3>
+   <div class="col-lg-12"><h3>Alerts</h3>
      <div class="bs-component">
        <div class="alert alert-dismissible alert-warning">
-          <button type="button" class="close" data-dismiss="alert">&times;</button>
-         <h4 class="alert-heading">Warning!</h4>
+          <button type="button" class="close" data-dismiss="alert">&times;</button><h4 class="alert-heading">Warning!</h4>
          <p class="mb-0">Best check yo self, you're not looking too good. Nulla vitae elit libero, a pharetra augue. Praesent commodo cursus magna, <a href="#" class="alert-link">vel scelerisque nisl consectetur et</a>.</p>
        </div>
      </div>
@@ -1376,8 +1370,7 @@
      </div>
    </div>
  </div>
- <div>
-   <h3>Badges</h3>
+ <div><h3>Badges</h3>
    <div class="bs-component" style="margin-bottom: 40px;">
       <span class="badge badge-primary">Primary</span>
       <span class="badge badge-secondary">Secondary</span>
@@ -1403,8 +1396,7 @@
 <div class="bs-docs-section">
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h2 id="images">Images</h2>
+     <div class="page-header"><h2 id="images" aria-label="Images">Images<a href="#images" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Images</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
      </div>
    </div>
  </div>
@@ -1422,16 +1414,13 @@
 <div class="bs-docs-section">
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h2 id="progress">Progress</h2>
-     </div>
-     <h3 id="progress-basic">Basic</h3>
+     <div class="page-header"><h2 id="progress" aria-label="Progress">Progress<a href="#progress" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Progress</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
+     </div><h3 id="progress-basic" aria-label="Basic">Basic<a href="#progress-basic" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Basic</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
      <div class="bs-component">
        <div class="progress">
          <div class="progress-bar" role="progressbar" style="width: 25%;" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
        </div>
-     </div>
-     <h3 id="progress-alternatives">Contextual alternatives</h3>
+     </div><h3 id="progress-alternatives" aria-label="Contextual alternatives">Contextual alternatives<a href="#progress-alternatives" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Contextual alternatives</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
      <div class="bs-component">
        <div class="progress">
          <div class="progress-bar bg-success" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
@@ -1445,16 +1434,14 @@
        <div class="progress">
          <div class="progress-bar bg-danger" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
        </div>
-     </div>
-     <h3 id="progress-multiple">Multiple bars</h3>
+     </div><h3 id="progress-multiple" aria-label="Multiple bars">Multiple bars<a href="#progress-multiple" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Multiple bars</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
      <div class="bs-component">
        <div class="progress">
          <div class="progress-bar" role="progressbar" style="width: 15%" aria-valuenow="15" aria-valuemin="0" aria-valuemax="100"></div>
          <div class="progress-bar bg-success" role="progressbar" style="width: 30%" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100"></div>
          <div class="progress-bar bg-info" role="progressbar" style="width: 20%" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100"></div>
        </div>
-     </div>
-     <h3 id="progress-striped">Striped</h3>
+     </div><h3 id="progress-striped" aria-label="Striped">Striped<a href="#progress-striped" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Striped</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
      <div class="bs-component">
        <div class="progress">
          <div class="progress-bar progress-bar-striped" role="progressbar" style="width: 10%" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100"></div>
@@ -1471,8 +1458,7 @@
        <div class="progress">
          <div class="progress-bar progress-bar-striped bg-danger" role="progressbar" style="width: 100%" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
        </div>
-     </div>
-     <h4 id="progress-animated">Animated</h4>
+     </div><h4 id="progress-animated" aria-label="Animated">Animated<a href="#progress-animated" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Animated</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
      <div class="bs-component">
        <div class="progress">
          <div class="progress-bar progress-bar-striped progress-bar-animated" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" style="width: 75%"></div>
@@ -1484,14 +1470,11 @@
 <div class="bs-docs-section">
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h2 id="containers">Containers</h2>
+     <div class="page-header"><h2 id="containers" aria-label="Containers">Containers<a href="#containers" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Containers</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
      </div>
      <div class="bs-component">
-       <div class="jumbotron">
-         <h2 class="display-3">Hello, world!</h2>
-         <p class="lead">This is a simple hero unit, a simple jumbotron-style component for calling extra attention to featured content or information.</p>
-         <hr class="my-4" />
+       <div class="jumbotron"><h2 class="display-3">Hello, world!</h2>
+         <p class="lead">This is a simple hero unit, a simple jumbotron-style component for calling extra attention to featured content or information.</p><hr class="my-4" />
          <p>It uses utility classes for typography and spacing to space content out within the larger container.</p>
          <p class="lead">
             <a class="btn btn-primary btn-lg" href="#" role="button">Learn more</a>
@@ -1501,8 +1484,7 @@
    </div>
  </div>
  <div class="row">
-   <div class="col-lg-12">
-     <h3 id="list-groups">List groups</h3>
+   <div class="col-lg-12"><h3 id="list-groups" aria-label="List groups">List groups<a href="#list-groups" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to List groups</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
    </div>
  </div>
  <div class="row">
@@ -1533,16 +1515,14 @@
      <div class="bs-component">
        <div class="list-group">
           <a href="#" class="list-group-item list-group-item-action flex-column align-items-start active">
-           <div class="d-flex w-100 justify-content-between">
-             <h6 class="mb-1">List group item heading</h6>
+           <div class="d-flex w-100 justify-content-between"><h6 class="mb-1">List group item heading</h6>
               <small>3 days ago</small>
            </div>
            <p class="mb-1">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p>
             <small>Donec id elit non mi porta.</small>
           </a>
           <a href="#" class="list-group-item list-group-item-action flex-column align-items-start">
-           <div class="d-flex w-100 justify-content-between">
-             <h6 class="mb-1">List group item heading</h6>
+           <div class="d-flex w-100 justify-content-between"><h6 class="mb-1">List group item heading</h6>
               <small class="text-muted">3 days ago</small>
            </div>
            <p class="mb-1">Donec id elit non mi porta gravida at eget metus. Maecenas sed diam eget risus varius blandit.</p>
@@ -1553,128 +1533,109 @@
    </div>
  </div>
  <div class="row">
-   <div class="col-lg-12">
-     <h3 id="cards">Cards</h3>
+   <div class="col-lg-12"><h3 id="cards" aria-label="Cards">Cards<a href="#cards" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Cards</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
    </div>
  </div>
  <div class="row">
    <div class="col-md-6">
-     <div class="bs-component">
-       <h4 id="cards-bg">Background</h4>
+     <div class="bs-component"><h4 id="cards-bg" aria-label="Background">Background<a href="#cards-bg" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Background</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
        <div class="card bg-primary mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Primary card title</h5>
+         <div class="card-body"><h5 class="card-title">Primary card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card bg-secondary mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Secondary card title</h5>
+         <div class="card-body"><h5 class="card-title">Secondary card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card text-white bg-success mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Success card title</h5>
+         <div class="card-body"><h5 class="card-title">Success card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card text-white bg-danger mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Danger card title</h5>
+         <div class="card-body"><h5 class="card-title">Danger card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card text-white bg-warning mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Warning card title</h5>
+         <div class="card-body"><h5 class="card-title">Warning card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card text-white bg-info mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Info card title</h5>
+         <div class="card-body"><h5 class="card-title">Info card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card bg-light mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Light card title</h5>
+         <div class="card-body"><h5 class="card-title">Light card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card text-white bg-dark mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Dark card title</h5>
+         <div class="card-body"><h5 class="card-title">Dark card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
      </div>
    </div>
    <div class="col-md-6">
-     <div class="bs-component">
-       <h4 id="cards-out">Outline</h4>
+     <div class="bs-component"><h4 id="cards-out" aria-label="Outline">Outline<a href="#cards-out" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Outline</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4>
        <div class="card text-primary border-primary mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Primary card title</h5>
+         <div class="card-body"><h5 class="card-title">Primary card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card text-secondary border-secondary mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Secondary card title</h5>
+         <div class="card-body"><h5 class="card-title">Secondary card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card text-success border-success mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Success card title</h5>
+         <div class="card-body"><h5 class="card-title">Success card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card text-danger border-danger mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Danger card title</h5>
+         <div class="card-body"><h5 class="card-title">Danger card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card text-warning border-warning mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Warning card title</h5>
+         <div class="card-body"><h5 class="card-title">Warning card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card text-info border-info mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Info card title</h5>
+         <div class="card-body"><h5 class="card-title">Info card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card border-light mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Light card title</h5>
+         <div class="card-body"><h5 class="card-title">Light card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
        <div class="card border-dark mb-3">
          <div class="card-header">Header</div>
-         <div class="card-body">
-           <h5 class="card-title">Dark card title</h5>
+         <div class="card-body"><h5 class="card-title">Dark card title</h5>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
          </div>
        </div>
@@ -1686,15 +1647,13 @@
    <div class="bs-component">
      <div class="card mb-3 border border-primary">
         <img src="https://picsum.photos/seed/17/750/325" class="card-img-top" alt="..." />
-       <div class="card-body">
-         <h5 class="card-title">Card title</h5>
+       <div class="card-body"><h5 class="card-title">Card title</h5>
          <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
          <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
        </div>
      </div>
      <div class="card mb-3 border border-primary">
-       <div class="card-body">
-         <h5 class="card-title">Card title</h5>
+       <div class="card-body"><h5 class="card-title">Card title</h5>
          <p class="card-text">This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
          <p class="card-text"><small class="text-muted">Last updated 3 mins ago</small></p>
        </div>
@@ -1706,11 +1665,8 @@
  <div class="row">
    <div class="col-lg-12">
      <div class="bs-component">
-       <div class="card mb-3">
-         <h3 class="card-header">Card header</h3>
-         <div class="card-body">
-           <h5 class="card-title">Special title treatment</h5>
-           <h6 class="card-subtitle text-muted">Support card subtitle</h6>
+       <div class="card mb-3"><h3 class="card-header">Card header</h3>
+         <div class="card-body"><h5 class="card-title">Special title treatment</h5><h6 class="card-subtitle text-muted">Support card subtitle</h6>
          </div>
           <svg xmlns="http://www.w3.org/2000/svg" class="d-block user-select-none" width="100%" height="200" aria-label="Placeholder: Image cap" focusable="false" role="img" preserveAspectRatio="xMidYMid slice" viewBox="0 0 318 180" style="font-size:1.125rem;text-anchor:middle">
             <rect width="100%" height="100%" fill="#868e96"></rect>
@@ -1731,9 +1687,7 @@
          <div class="card-footer text-muted"> 2 days ago</div>
        </div>
        <div class="card">
-         <div class="card-body">
-           <h4 class="card-title">Card title</h4>
-           <h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6>
+         <div class="card-body"><h4 class="card-title">Card title</h4><h6 class="card-subtitle mb-2 text-muted">Card subtitle</h6>
            <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
             <a href="#" class="card-link">Card link</a>
             <a href="#" class="card-link">Another link</a>
@@ -1746,29 +1700,25 @@
 <div class="bs-docs-section">
  <div class="row">
    <div class="col-lg-12">
-     <div class="page-header">
-       <h2 id="dialogs">Dialogs</h2>
+     <div class="page-header"><h2 id="dialogs" aria-label="Dialogs">Dialogs<a href="#dialogs" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Dialogs</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
      </div>
    </div>
  </div>
  <div class="row">
-   <div class="col">
-     <h3>Popovers</h3>
+   <div class="col"><h3>Popovers</h3>
      <div class="bs-component" style="margin-bottom: 3em;">
         <button type="button" class="btn btn-secondary" title="Popover Title" data-container="body" data-toggle="popover" data-placement="left" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">Left</button>
         <button type="button" class="btn btn-secondary" title="Popover Title" data-container="body" data-toggle="popover" data-placement="top" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">Top</button>
         <button type="button" class="btn btn-secondary" title="Popover Title" data-container="body" data-toggle="popover" data-placement="bottom" data-content="Vivamus
                 sagittis lacus vel augue laoreet rutrum faucibus.">Bottom</button>
         <button type="button" class="btn btn-secondary" title="Popover Title" data-container="body" data-toggle="popover" data-placement="right" data-content="Vivamus sagittis lacus vel augue laoreet rutrum faucibus.">Right</button>
-     </div>
-     <h3>Tooltips</h3>
+     </div><h3>Tooltips</h3>
      <div class="bs-component" style="margin-bottom: 3em;">
         <button type="button" class="btn btn-secondary" data-toggle="tooltip" data-placement="left" title="Tooltip on left">Left</button>
         <button type="button" class="btn btn-secondary" data-toggle="tooltip" data-placement="top" title="Tooltip on top">Top</button>
         <button type="button" class="btn btn-secondary" data-toggle="tooltip" data-placement="bottom" title="Tooltip on bottom">Bottom</button>
         <button type="button" class="btn btn-secondary" data-toggle="tooltip" data-placement="right" title="Tooltip on right">Right</button>
-     </div>
-     <h3>Toasts</h3>
+     </div><h3>Toasts</h3>
      <div class="bs-component">
        <div class="toast show" role="alert" aria-live="assertive" aria-atomic="true">
          <div class="toast-header">
@@ -1783,11 +1733,9 @@
      </div>
    </div>
  </div>
-</div>
-<h2 id="chulapa-comp">
+</div><h2 id="chulapa-comp" aria-label="Chulapa components">
   <span class="chulapa">Chulapa</span> components
-</h2>
-<h3 id="callouts">Callouts</h3>
+<a href="#chulapa-comp" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Chulapa components</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2><h3 id="callouts" aria-label="Callouts">Callouts<a href="#callouts" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Callouts</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <div class="bs-component">
  <div class="callout-note" role="note" aria-label="Note">
    <p>Keep a copy of your draft before changing its permalink.</p>
@@ -1815,8 +1763,7 @@
      <div>
         <i class="far fa-folder-open mt-2 mr-1 fa-xs" aria-hidden="true"></i>
      </div>
-     <div class="d-flex flex-wrap">
-        <a href="https://dieghernan.github.io/chulapa-gem/categories#skins" class="badge chulapa-pill-bg-secondary mt-1 p-category" rel="tag">skins</a>
+     <div class="d-flex flex-wrap"><a href="https://dieghernan.github.io/chulapa-gem/categories#skins" class="badge chulapa-pill-bg-secondary mt-1 p-category" rel="tag">skins</a>
      </div>
    </div>
  </div>
@@ -1827,12 +1774,11 @@
      <div>
         <i class="fas fa-tag mt-2 mr-1 fa-xs" aria-hidden="true"></i>
      </div>
-     <div>
-        <a href="https://dieghernan.github.io/chulapa-gem/tags#skin" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag" >skin</a>
-        <a href="https://dieghernan.github.io/chulapa-gem/tags#bootstrap" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag" >bootstrap</a>
-        <a href="https://dieghernan.github.io/chulapa-gem/tags#current-theme" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag" >current-theme</a>
-        <a href="https://dieghernan.github.io/chulapa-gem/tags#header-hero" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag" >header-hero</a>
-        <a href="https://dieghernan.github.io/chulapa-gem/tags#image" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag" >image</a>
+     <div><a href="https://dieghernan.github.io/chulapa-gem/tags#skin" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag" >skin</a>
+      <a href="https://dieghernan.github.io/chulapa-gem/tags#bootstrap" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag" >bootstrap</a>
+      <a href="https://dieghernan.github.io/chulapa-gem/tags#current-theme" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag" >current-theme</a>
+      <a href="https://dieghernan.github.io/chulapa-gem/tags#header-hero" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag" >header-hero</a>
+      <a href="https://dieghernan.github.io/chulapa-gem/tags#image" class="badge chulapa-pill-bg-primary mt-1 p-category" rel="tag" >image</a>
      </div>
    </div>
  </div>
@@ -1872,7 +1818,7 @@
 	  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
-	<script src="/chulapa-gem/assets/js/chulapa_script.js"></script>
+  <script src="/chulapa-gem/assets/js/chulapa_script.min.js"></script>
 	<!-- start custom scripts to be placed at the bottom of the page -->
 <!-- end custom bottom scripts -->
 	</body>

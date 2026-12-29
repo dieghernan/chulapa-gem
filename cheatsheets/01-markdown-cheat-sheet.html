@@ -2,11 +2,11 @@
 <html lang="en-US">
 <head>
     <meta charset="utf-8">
-    <!-- Chulapa Jekyll Theme - v2.3.0 -->
+    <!-- Chulapa Jekyll Theme - v2.4.0 -->
     <!-- MIT License -->
     <!-- Docs: https://dieghernan.github.io/chulapa -->
     <!-- Repo: https://github.com/dieghernan/chulapa -->
-    <!-- Page build 2026-12-11 -->
+    <!-- Page build 2026-12-29 -->
     <!-- Jekyll Version 4.4.1 -->
     <!-- Google structured data -->
     <script type="application/ld+json">
@@ -20,7 +20,6 @@
         "description": "The basic syntax of your page - A demo page checking Markdown",
         "inLanguage": "en-US",
         "headline": "Markdown cheatsheet",
-        "datePublished": "2026-12-11T05:19:01+00:00",
         "author": {"@id": "https://dieghernan.github.io/chulapa-gem/#author"},
         "publisher": {
           "@type": "Organization",
@@ -108,7 +107,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7/css/all.min.css">
-    <link rel="preload" href="/chulapa-gem/assets/js/chulapa_script.js" as="script" >
+    <link rel="preload" href="/chulapa-gem/assets/js/chulapa_script.min.js" as="script" >
     <link rel="preload" href="/chulapa-gem/assets/fonts/Chulapa/Chulapa-Bold_vmod.otf" as="font" type="font/otf" crossorigin>
     <!-- Theme css (Bootstrap included) -->
     <link rel="stylesheet" id="maincss" href="https://dieghernan.github.io/chulapa-gem/assets/css/main.css" >
@@ -122,7 +121,7 @@
 </head>
 <body class="d-flex flex-column" id="body">
 	<a class="sr-only sr-only-focusable chulapa-skip-link" href="#chulapa-content">Skip to content</a>
-	<nav class="navbar navbar-expand-md sticky-top navbar-chulapa" aria-label="primary-navigation">
+	<nav class="navbar navbar-expand-md sticky-top navbar-chulapa" aria-label="Primary navigation">
 	<div class="container-fluid mx-md-2">
 			<a class="navbar-brand font-weight-bold" href="https://dieghernan.github.io/chulapa-gem/">Home</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggler" aria-controls="navbarToggler" aria-expanded="false" aria-label="Toggle navigation">
 				<span class="navbar-toggler-icon"></span>
@@ -139,14 +138,20 @@
 					</li><li class="nav-item">
 						<a class="nav-link " href="https://github.com/dieghernan/chulapa-101/generate">Use this template</a>
 					</li><li class="nav-item">
-						<a class="nav-link " href="https://dieghernan.github.io/chulapa-gem/search.html">
-							<i class="fa fa-search mr-1" aria-hidden="true"></i><span class="d-md-none" aria-hidden="true">Search</span><span class="sr-only">Search</span>
+						<a class="nav-link " href="https://dieghernan.github.io/chulapa-gem/search.html"><svg class="chulapa-icon"
+     aria-hidden="true"
+     width="1.25em" height="1.25em" fill="currentColor"
+     viewBox="0 0 640 640">
+  <!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. -->
+ <path d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z" />
+</svg><span class="d-md-none ml-1" aria-hidden="true">Search</span><span class="sr-only">Search</span>
 						</a>
 					</li>
 			</ul>
 			</div></div>
 </nav>
-			<div id="chulapa-content" tabindex="-1"></div><div class="h-entry d-flex flex-column flex-fill">
+			<div id="chulapa-content" tabindex="-1"></div>
+	<div class="h-entry d-flex flex-column flex-fill">
     <a class="u-url d-none" href="https://dieghernan.github.io/chulapa-gem/cheatsheets/01-markdown-cheat-sheet">Invisible link to canonical for Microformats</a>
 	<main class="d-flex flex-column flex-fill">
 	<header class="d-flex align-items-center hero-chulapa"><div class="container-lg py-4">
@@ -155,9 +160,9 @@
  </div>
 </header>
 	<div class="container-lg pb-3 flex-fill">
-<div class="row my-1">
+<div class="row my-1 pr-1 pr-lg-0">
 <div class="col-lg-5 offset-lg-2 col small">
- <nav aria-label="breadcrumb">
+ <nav aria-label="breadcrumb" class="chulapa-breadcrumb">
   <ol class="breadcrumb my-0 py-0 chulapa-bg-transparent pl-0" itemscope itemtype="https://schema.org/BreadcrumbList" itemid="https://dieghernan.github.io/chulapa-gem/cheatsheets/01-markdown-cheat-sheet#breadcrumb">
             <li class="breadcrumb-item" itemprop="itemListElement" itemscope
           itemtype="https://schema.org/ListItem" itemid="https://dieghernan.github.io/chulapa-gem/cheatsheets/01-markdown-cheat-sheet#breadcrumb-1"><a href="https://dieghernan.github.io/chulapa-gem/cheatsheets" itemprop="item"><span itemprop="name">Cheatsheets</span></a>
@@ -171,20 +176,19 @@
  </ol>
  </nav>
  </div>
-         <div class="col-lg-3 col-sm-4 col-3 text-right lead chulapaDateSocial">
-            <a  href="https://twitter.com/intent/tweet?url=https://dieghernan.github.io/chulapa-gem/cheatsheets/01-markdown-cheat-sheet&text=Markdown+cheatsheet&hashtags=starter,syntax,markdown" title="Share on X" aria-label="Share on X" ><i class="fab fa-square-x-twitter fa-lg" aria-hidden="true"></i></a>
-            <a href="https://bsky.app/intent/compose?text=Markdown%20cheatsheet%20https://dieghernan.github.io/chulapa-gem/cheatsheets/01-markdown-cheat-sheet%20%23starter%20%23syntax%20%23markdown" title="Share on Bluesky" aria-label="Share on Bluesky"><i class="fa-brands fa-square-bluesky fa-lg" aria-hidden="true"></i></a>
-            <a  class="d-none d-sm-inline" href="https://www.facebook.com/sharer.php?u=https://dieghernan.github.io/chulapa-gem/cheatsheets/01-markdown-cheat-sheet" title="Share on Facebook" aria-label="Share on Facebook" ><i class="fab fa-facebook-square fa-lg" aria-hidden="true"></i></a>
-             <a  class="d-none d-sm-inline" href="https://api.whatsapp.com/send?&text=Markdown+cheatsheet%20https://dieghernan.github.io/chulapa-gem/cheatsheets/01-markdown-cheat-sheet" title="Share on Whatsapp" aria-label="Share on Whatsapp" ><i class="fab fa-whatsapp-square fa-lg" aria-hidden="true"></i></a>
-         <a  class="d-none d-sm-inline" href="https://www.linkedin.com/shareArticle?url=https://dieghernan.github.io/chulapa-gem/cheatsheets/01-markdown-cheat-sheet&title=Markdown+cheatsheet" title="Share on LinkedIn" aria-label="Share on LinkedIn"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a>
+         <div class="col-auto col-lg-3 lead chulapaDateSocial chulapa-share-links d-flex align-self-start flex-wrap justify-content-end mr-n1">
+            <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fdieghernan.github.io%2Fchulapa-gem%2Fcheatsheets%2F01-markdown-cheat-sheet&amp;text=Markdown+cheatsheet&amp;hashtags=starter%2Csyntax%2Cmarkdown" title="Share on X" aria-label="Share on X"><i class="fab fa-square-x-twitter fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1" href="https://bsky.app/intent/compose?text=Markdown+cheatsheet+https%3A%2F%2Fdieghernan.github.io%2Fchulapa-gem%2Fcheatsheets%2F01-markdown-cheat-sheet+%23starter+%23syntax+%23markdown" title="Share on Bluesky" aria-label="Share on Bluesky"><i class="fa-brands fa-square-bluesky fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1 d-none d-sm-inline" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fdieghernan.github.io%2Fchulapa-gem%2Fcheatsheets%2F01-markdown-cheat-sheet" title="Share on Facebook" aria-label="Share on Facebook"><i class="fab fa-facebook-square fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1 d-none d-sm-inline" href="https://api.whatsapp.com/send?text=Markdown+cheatsheet+https%3A%2F%2Fdieghernan.github.io%2Fchulapa-gem%2Fcheatsheets%2F01-markdown-cheat-sheet" title="Share on WhatsApp" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp-square fa-lg" aria-hidden="true"></i></a>
+            <a class="ml-1 d-none d-sm-inline" href="https://www.linkedin.com/shareArticle?url=https%3A%2F%2Fdieghernan.github.io%2Fchulapa-gem%2Fcheatsheets%2F01-markdown-cheat-sheet&amp;title=Markdown+cheatsheet" title="Share on LinkedIn" aria-label="Share on LinkedIn"><i class="fab fa-linkedin fa-lg" aria-hidden="true"></i></a>
          </div></div>
 		<div class="row pt-2">
 			<div class="col-lg-2 mt-lg-3 small"><span class="p-author h-card d-none" hidden><span class="p-name">Your Name</span></span></div>
 			<article id="maincontent" class="col-lg-8 mt-3">
-			<div class="e-content"><h2 id="whats-markdown">What’s Markdown?</h2>
+			<div class="e-content"><h2 id="whats-markdown" aria-label="What’s Markdown?">What’s Markdown?<a href="#whats-markdown" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to What’s Markdown?</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <p>Markdown is a lightweight markup language that you can use to add formatting elements to plaintext text documents. Created by <a href="https://daringfireball.net/projects/markdown/">John Gruber</a> in 2004, Markdown is now one of the world’s most popular markup languages.</p>
-<p><a href="https://www.markdownguide.org/basic-syntax/">https://www.markdownguide.org/basic-syntax/</a></p>
-<h2 id="markdown-cheatsheet">Markdown cheatsheet</h2>
+<p><a href="https://www.markdownguide.org/basic-syntax/">https://www.markdownguide.org/basic-syntax/</a></p><h2 id="markdown-cheatsheet" aria-label="Markdown cheatsheet">Markdown cheatsheet<a href="#markdown-cheatsheet" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Markdown cheatsheet</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2>
 <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>Text can be <span class="gs">**bold**</span>, _italic_, or ~~strikethrough~~.
 </code></pre></div></div>
 <p>Text can be <strong>bold</strong>, <em>italic</em>, or <del>strikethrough</del>.</p>
@@ -208,13 +212,7 @@ and this paragraph.
 <span class="gu">##### Header 5</span>
 
 <span class="gu">###### Header 6</span>
-</code></pre></div></div>
-<h1 id="header-1">Header 1</h1>
-<h2 id="header-2">Header 2</h2>
-<h3 id="header-3">Header 3</h3>
-<h4 id="header-4">Header 4</h4>
-<h5 id="header-5">Header 5</h5>
-<h6 id="header-6">Header 6</h6>
+</code></pre></div></div><h1 id="header-1" aria-label="Header 1">Header 1<a href="#header-1" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Header 1</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h1><h2 id="header-2" aria-label="Header 2">Header 2<a href="#header-2" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Header 2</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h2><h3 id="header-3" aria-label="Header 3">Header 3<a href="#header-3" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Header 3</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3><h4 id="header-4" aria-label="Header 4">Header 4<a href="#header-4" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Header 4</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h4><h5 id="header-5" aria-label="Header 5">Header 5<a href="#header-5" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Header 5</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h5><h6 id="header-6" aria-label="Header 6">Header 6<a href="#header-6" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Header 6</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h6>
 <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gt">&gt; This is a blockquote following a header.</span>
 <span class="gt">&gt;</span>
 <span class="gt">&gt; When something is important enough, you do it even if the odds are not in your favor.</span>
@@ -322,8 +320,7 @@ And a task list:
  <li>Actual numbers don’t matter, just that it’s a numbet or not.</li>
  <li>
    <p>And another item.</p>
-   <p>You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces.</p>
-   <h1 id="and-a-header">And a header</h1>
+   <p>You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces.</p><h1 id="and-a-header" aria-label="And a header">And a header<a href="#and-a-header" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to And a header</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h1>
  </li>
 </ol>
 <p>Unordered list can use asterisks:</p>
@@ -388,7 +385,7 @@ A table
 
 </code></pre></div></div>
 <p>A table</p>
-<table>
+<div class="table-responsive"><table>
 <thead>
    <tr>
      <th style="text-align: left"><strong>id</strong></th>
@@ -423,7 +420,7 @@ A table
      <td style="text-align: center">M</td>
    </tr>
  </tbody>
-</table>
+</table></div>
 <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code>There's a horizontal rule below this.
 <span class="p">
 * * *
@@ -432,10 +429,8 @@ Another
 <span class="p">
 ---
 </span></code></pre></div></div>
-<p>There’s a horizontal rule below this.</p>
-<hr />
-<p>Another</p>
-<hr />
+<p>There’s a horizontal rule below this.</p><hr />
+<p>Another</p><hr />
 <div class="language-markdown highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="gs">**Small image**</span>
 
 <span class="p">![</span><span class="nv">Octocat</span><span class="p">](</span><span class="sx">https://github.githubassets.com/images/icons/emoji/octocat.png</span><span class="p">)</span>
@@ -447,8 +442,7 @@ Another
 <p><strong>Small image</strong></p>
 <p><img src="https://github.githubassets.com/images/icons/emoji/octocat.png" alt="Octocat" /></p>
 <p><strong>Large image</strong></p>
-<p><img src="https://guides.github.com/activities/hello-world/branching.png" alt="Branching" /></p>
-<h3 id="definition-lists-can-be-used-with-html-syntax">Definition lists can be used with HTML syntax.</h3>
+<p><img src="https://guides.github.com/activities/hello-world/branching.png" alt="Branching" /></p><h3 id="definition-lists-can-be-used-with-html-syntax" aria-label="Definition lists can be used with HTML syntax.">Definition lists can be used with HTML syntax.<a href="#definition-lists-can-be-used-with-html-syntax" class="chulapa-header-link ml-2 chulapaDateSocial" title="Permalink"><span class="sr-only">Permalink to Definition lists can be used with HTML syntax.</span><i class="fas fa-link fa-2xs align-middle" aria-hidden="true"></i></a></h3>
 <div class="language-html highlighter-rouge"><div class="highlight"><pre class="highlight"><code><span class="nt">&lt;dl&gt;</span>
 <span class="nt">&lt;dt&gt;</span>Name<span class="nt">&lt;/dt&gt;</span>
 <span class="nt">&lt;dd&gt;</span>Godzilla<span class="nt">&lt;/dd&gt;</span>
@@ -488,33 +482,13 @@ Another
 </div></article>
 		</div>
 	</div>
-	</main><nav aria-label="Navigation" class="container-lg chulapa-pagination  ">
- <ul class="col-lg-8 offset-lg-2 pagination chulapa-pagination-round px-0 ">
-   <li class="page-item text-left mr-0 invisible">
-      <span class="page-link border-0 px-4">
-	  <i class="fa fa-chevron-left" aria-hidden="true"></i><span class="sr-only">Previous</span>
-	  </span>
-   </li>
-   <li class="page-item border-0 disabled text-left ml-0 mr-auto d-none d-md-inline invisible">
-     <p class="page-link chulapa-label"></p>
-   </li>
-   <li class="page-item border-0 disabled text-left ml-0 mr-auto d-none d-sm-inline d-md-none invisible">
-     <p class="page-link chulapa-label"></p>
-   </li>
-	 <li class="page-item disabled mx-auto invisible">
-	  <p class="page-link">|</p>
-	 </li>	
-	 <li class="page-item border-0 disabled text-right mr-0 ml-auto d-none d-sm-inline d-md-none ">
-	   <p class="page-link chulapa-label">kramdown cheat...</p>
-	 </li>
-	 <li class="page-item border-0 disabled text-right mr-0 ml-auto d-none d-md-inline ">
-	   <p class="page-link chulapa-label">kramdown cheatsheet</p>
-	 </li>
-   <li class="page-item text-right ml-0 ">
-      <a class="page-link border-0 px-4" href="https://dieghernan.github.io/chulapa-gem/cheatsheets/02-kramdown-cheat-sheet">
-	  <i class="fa fa-chevron-right" aria-hidden="true"></i><span class="sr-only">Next</span></a>
-   </li>
- </ul>
+	</main><nav aria-label="Adjacent pages" class="container-lg chulapa-pagination chulapa-post-nav">
+ <ul class="col-lg-8 offset-lg-2 pagination chulapa-pagination-round px-0"><li class="page-item chulapa-post-nav-next text-right">
+        <a class="page-link border-0" href="https://dieghernan.github.io/chulapa-gem/cheatsheets/02-kramdown-cheat-sheet" rel="next">
+          <span class="chulapa-post-nav-title"><span class="sr-only">Next: </span>kramdown cheatsheet</span>
+          <span class="chulapa-post-nav-arrow" aria-hidden="true"></span>
+        </a>
+     </li></ul>
 </nav></div>
   <!-- Footer -->
   <footer class="footer-chulapa text-center mt-0 pt-3">
@@ -550,7 +524,7 @@ Another
 	  <script src="https://cdn.jsdelivr.net/npm/jquery@3.5.1/dist/jquery.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.min.js" integrity="sha384-+sLIOodYLS7CIrQpBjl+C7nPvqq+FbNUBDunl/OZv93DB7Ln/533i8e/mZXLi/P+" crossorigin="anonymous"></script>
-	<script src="/chulapa-gem/assets/js/chulapa_script.js"></script>
+  <script src="/chulapa-gem/assets/js/chulapa_script.min.js"></script>
 	<!-- start custom scripts to be placed at the bottom of the page -->
 <!-- end custom bottom scripts -->
 	</body>
